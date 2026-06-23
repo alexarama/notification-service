@@ -5,10 +5,12 @@ import com.example.notificationservice.model.Notification;
 import com.example.notificationservice.repository.NotificationRepository;
 import lombok.RequiredArgsConstructor;
 import lombok.extern.slf4j.Slf4j;
+import org.springframework.cloud.context.config.annotation.RefreshScope;
 import org.springframework.data.domain.Page;
 import org.springframework.data.domain.Pageable;
 import org.springframework.stereotype.Service;
 
+@RefreshScope
 @Slf4j
 @Service
 @RequiredArgsConstructor
